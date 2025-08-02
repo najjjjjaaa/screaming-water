@@ -1,0 +1,52 @@
+/* Set beige background and pixel font */
+body {
+  background-color: #fdfdfd;
+  font-family: 'Press Start 2P', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Container layout */
+.container {
+  text-align: center;
+}
+
+/* Image and button center stack */
+.bottle-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Water bottle image style */
+#bottle {
+  width: 300px;
+  height: auto;
+  margin: 20px 0;
+}
+/* Cute pixel-style button */
+.cute-button {
+  background-color: #beb6fb;
+  color: rgb(237, 228, 228);
+  border: none;
+  padding: 15px 30px;
+  font-size: 20px;
+  text-transform: none;
+  font-family: 'Press Start 2P', cursive;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cute-button:hover {
+  background-color: #6f6c8a;
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none;
+}
